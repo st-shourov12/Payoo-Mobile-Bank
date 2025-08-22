@@ -4,8 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+       <!-- tailwind -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font-awesome-cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-<body>
-    <h1>I am Fucker</h1>
+<body class="bg-[#f4f5f7] h-[100vh] max-w-lg mx-auto">
+    <header class="flex justify-between items-center p-5 border-b-1 border-gray-400 bg-white">
+        <div class="logo flex items-center">
+            <img src="./assets/img/Group.png" alt="">
+            <div>
+                <h2 class="text-xl font-extrabold">$<span id="money">45000</span></h2>
+                <p class="text-[#08080880]">Available Balance</p>
+            </div>
+        </div>
+        <div class="log-out">
+            <button class="btn text-[#08080880] bg-white rounded-xl"><i class="fa-solid fa-right-from-bracket rotate-180"></i>log Out</button>
+        </div>
+    </header>
+    <main>
+        <div class="bg-white p-5">
+            <div>
+                <h1 class="text-2xl font-bold">🔥 Welcome to Payooo!</h1>
+                <p class="text-[#08080880]">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+            </div>
+
+            <div class="card-container grid grid-cols-3 gap-4 my-5">
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/wallet1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Add Money</h3>
+                </div>
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/send1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Cashout</h3>
+                </div>
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/money1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Transfer Money</h3>
+                </div>
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/bonus1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Get Bonus</h3>
+                </div>
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/purse1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Pay Bill</h3>
+                </div>
+                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                    <img src="./assets/img/transaction1.png" width="24px" height="24px" class="mx-auto" alt="">
+                    <h3>Transactions</h3>
+                </div>
+            </div>
+        </div>
+        
+        
+    </main>
 </body>
 </html>
