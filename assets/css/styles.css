@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+
+.active-class{
+    border: 1px solid oklch(62.3% 0.214 259.815);
+    color: oklch(62.3% 0.214 259.815);
+    font-weight: 700;
+}

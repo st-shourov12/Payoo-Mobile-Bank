@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
        <!-- tailwind -->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- font-awesome-cdn  -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-<body class="bg-[#f4f5f7] h-[100vh] max-w-lg mx-auto">
+<body class="bg-[#f4f5f7] max-w-lg mx-auto">
     <header class="flex justify-between items-center p-5 border-b-1 border-gray-400 bg-white">
         <div class="logo flex items-center">
             <img src="./assets/img/Group.png" alt="">
@@ -24,41 +25,129 @@
         </div>
     </header>
     <main>
-        <div class="bg-white p-5">
+        <div class="bg-white p-5 rounded-b-3xl">
             <div>
                 <h1 class="text-2xl font-bold">🔥 Welcome to Payooo!</h1>
                 <p class="text-[#08080880]">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
             </div>
 
             <div class="card-container grid grid-cols-3 gap-4 my-5">
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="add" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/wallet1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Add Money</h3>
                 </div>
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="cash" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/send1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Cashout</h3>
                 </div>
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="transfer" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/money1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Transfer Money</h3>
                 </div>
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="get-bonus" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/bonus1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Get Bonus</h3>
                 </div>
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="paybill" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/purse1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Pay Bill</h3>
                 </div>
-                <div class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
+                <div id="transaction" class="card bg-white border-[#08080810] border flex flex-col justify-center items-center py-5 px-2.5 rounded-2xl text-center min-h-[90px]">
                     <img src="./assets/img/transaction1.png" width="24px" height="24px" class="mx-auto" alt="">
                     <h3>Transactions</h3>
                 </div>
             </div>
         </div>
+
+
+        <!-- Add Money section-->
+        <section id="add-section" class="p-5 hidden max-w-lg mx-auto">
+            <h2 class="my-3 font-bold text-xl">Add Money</h2>
+            <form action="" class="bg-white rounded-2xl p-8">
+                <label for="select-bank" class="font-medium">Select A Bank</label>
+                <select name="select" id="select-bank" class="select bg-[#f4f5f7] border-[#08080810] my-3 rounded-3xl w-full">
+                    <option value="">DBBL</option>
+                    <option value="">SIBL</option>
+                    <option value="">AIBL</option>
+                </select>
+                <label for="accountNumber" class="font-medium">Bank Account Number</label>
+                <input type="number" name="" id="accountNumber" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 11 Digit Account Number">
+                <label for="addAmount" class="font-medium">Amount to Add</label>
+                <input type="number" name="" id="addAmount" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Add amount to Add">
+                <label for="bankPin" class="font-medium">Pin Number</label>
+                <input type="number" name="" id="bankPin" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 4 digit pin number">
+                <button type="button" class="btn bg-[#0874f2] text-white mb-3 w-full rounded-3xl" id="add-money-btn">Add Money</button>
+            </form>
+        </section>
+
+        <!-- Cashout -->
+
+        <section id="cashout-section" class="p-5 hidden max-w-lg mx-auto">
+            <h2 class="my-3 font-bold text-xl">Cash Out</h2>
+            <form action="" class="bg-white rounded-2xl p-8">
+                <label for="agentNumber" class="font-medium">Agent Number</label>
+                <input type="number" name="" id="agentNumber" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 11 digit Number">
+                <label for="cashOutAmount" class="font-medium">Amount</label>
+                <input type="number" name="" id="cashOutAmount" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Add amount to Withdraw">
+                <label for="Pin" class="font-medium">Pin Number</label>
+                <input type="number" name="" id="Pin" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 4 digit pin number">
+                <button type="button" class="btn bg-[#0874f2] text-white mb-3 w-full rounded-3xl" id="wd-money-btn">Withdraw Money</button>
+            </form>
+        </section>
+
+
+        <!-- Transfer Money -->
         
+
+        <section id="transfer-section" class="p-5 hidden max-w-lg mx-auto">
+            <h2 class="my-3 font-bold text-xl">Transfer Money</h2>
+            <form action="" class="bg-white rounded-2xl p-8">
+                <label for="userNumber" class="font-medium">User Account Number</label>
+                <input type="number" name="" id="agentNumber" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 11 digit Number">
+                <label for="sendAmount" class="font-medium">Amount</label>
+                <input type="number" name="" id="sendAmount" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter amount to Transfer">
+                <label for="Pin" class="font-medium">Pin Number</label>
+                <input type="number" name="" id="Pin" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 4 digit pin number">
+                <button type="button" class="btn bg-[#0874f2] text-white mb-3 w-full rounded-3xl" id="send-money-btn">Send Money</button>
+            </form>
+        </section>
+        
+
+        <!-- Get Bonus -->
+        <section id="bonus-section" class="p-5 hidden max-w-lg mx-auto">
+            <h2 class="my-3 font-bold text-xl">Get Bonus</h2>
+            <form action="" class="bg-white rounded-2xl p-8">
+                <label for="bonus" class="font-medium">Enter Bonus Coupon</label>
+                <input type="number" name="" id="bonus" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter your coupon">
+                <button type="button" class="btn bg-[#0874f2] text-white mb-3 w-full rounded-3xl" id="bonus-btn">Get Bonus</button>
+            </form>
+        </section>
+
+
+        <!-- Pay Bill -->
+
+        <section id="pay-section" class="p-5 hidden max-w-lg mx-auto">
+            <h2 class="my-3 font-bold text-xl">Pay Bil</h2>
+            <form action="" class="bg-white rounded-2xl p-8">
+                <label for="select-bank" class="font-medium">Select To Play</label>
+                <select name="select" id="select-bank" class="select bg-[#f4f5f7] border-[#08080810] my-3 rounded-3xl w-full">
+                    <option value="">DBBL</option>
+                    <option value="">SIBL</option>
+                    <option value="">AIBL</option>
+                </select>
+                <label for="accountNumber" class="font-medium">Biller Account Number</label>
+                <input type="number" name="" id="accountNumber" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter Account Number">
+                <label for="payAmount" class="font-medium">Amount to Pay</label>
+                <input type="number" name="" id="payAmount" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Add amount to pay">
+                <label for="bankPin" class="font-medium">Pin Number</label>
+                <input type="number" name="" id="bankPin" class="bg-[#f4f5f7] input my-3 w-full rounded-3xl focus:outline-none" placeholder="Enter 4 digit pin number">
+                <button type="button" class="btn bg-[#0874f2] text-white mb-3 w-full rounded-3xl" id="pay-now-btn">Pay Now</button>
+            </form>
+        </section>
         
     </main>
+
+    <script src="./js/home.js"></script>
+    <script src="./js/card.js"></script>
 </body>
 </html>
